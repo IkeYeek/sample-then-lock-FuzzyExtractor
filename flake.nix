@@ -13,7 +13,7 @@
           inherit system;
         };
 
-        pythonEnv = pkgs.python314.withPackages (ps: with ps; [
+        pythonEnv = pkgs.python312.withPackages (ps: with ps; [
           numpy
           ipython  # optional, handy for REPL
         ]);
